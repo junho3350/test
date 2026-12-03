@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>과학기술정보통신부 주요 업무 안내 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 정부 상징 바 -->
+  <div class="gov-bar">
+    <div class="container gov-bar-inner">
+      <span class="gov-badge">대한민국 정부</span>
+      <span class="gov-text">이 누리집은 과학기술정보통신부의 주요 업무와 정책을 국민께 알기 쉽게 소개하는 정보전달 포털입니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 및 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="과학기술정보통신부 포털 홈">
+        <span class="logo-mark" aria-hidden="true">MSIT</span>
+        <span class="logo-text">
+          <strong>과학기술정보통신부</strong>
+          <small>주요 업무 안내 포털</small>
+        </span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <a href="#overview">기관 소개</a>
+        <a href="#duties">주요 업무</a>
+        <a href="#services">국민 체감 서비스</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-eyebrow">과학기술과 디지털로 여는 대한민국의 미래</span>
+          <h1>국민과 함께하는<br />과학기술·디지털 혁신</h1>
+          <p class="hero-desc">
+            과학기술정보통신부는 국가 연구개발(R&D) 혁신, 인공지능(AI)·디지털 전환,
+            초고속 통신·전파 인프라 구축, 미래 원천기술 확보를 통해 국민의 삶을 더 풍요롭고 안전하게 만듭니다.
+          </p>
+
+          <!-- 빠른 검색 -->
+          <div class="search-box" role="search">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="관심 있는 업무나 정책 키워드를 검색해 보세요 (예: AI, R&D, 통신비, 우주, 보안)"
+              aria-label="업무 및 정책 검색"
+            />
+            <button type="button" id="searchClearBtn" class="search-clear" hidden>초기화</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="images/post-hero.jpg" alt="과학기술정보통신부 우체국 및 디지털 소통 일러스트" />
+          </div>
+          <div class="hero-stats" aria-label="핵심 비전 지표">
+            <div class="stat-card">
+              <span class="stat-label">핵심 분야 01</span>
+              <strong>국가전략기술 R&D</strong>
+              <p>반도체·이차전지·첨단바이오 등 초격차 기술 육성</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">핵심 분야 02</span>
+              <strong>AI·디지털 대전환</strong>
+              <p>일상 속 인공지능 확산과 신뢰할 수 있는 디지털 사회</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">핵심 분야 03</span>
+              <strong>초연결 네트워크·우정</strong>
+              <p>5G·6G 통신 고도화 및 국민 생활 밀착 우체국 서비스</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">핵심 분야 04</span>
+              <strong>사이버 안전·포용</strong>
+              <p>디지털 재난 예방 및 전 국민 디지털 역량 강화</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기관 소개 -->
+    <section id="overview" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">기관 소개</span>
+          <h2>과학기술정보통신부는 어떤 일을 하나요?</h2>
+          <p>기초과학 연구부터 첨단 디지털 산업, 국민 생활과 밀접한 통신·우정 서비스까지 폭넓게 담당합니다.</p>
+        </div>
+
+        <div class="overview-grid">
+          <article class="overview-item">
+            <div class="overview-icon" aria-hidden="true">🔬</div>
+            <h3>과학기술 혁신 컨트롤타워</h3>
+            <p>국가 연구개발(R&D) 예산을 배분·조정하고, 연구자가 창의적이고 도전적인 연구에 몰입할 수 있는 환경을 조성합니다.</p>
+          </article>
+          <article class="overview-item">
+            <div class="overview-icon" aria-hidden="true">🤖</div>
+            <h3>디지털·AI 산업 육성</h3>
+            <p>인공지능, 클라우드, 소프트웨어 등 디지털 신산업을 육성하고 산업 전반의 디지털 전환을 지원합니다.</p>
+          </article>
+          <article class="overview-item">
+            <div class="overview-icon" aria-hidden="true">📡</div>
+            <h3>통신·전파·방송 인프라</h3>
+            <p>안정적인 초고속 통신망과 전파 자원을 관리하며, 공정한 통신 시장 경쟁과 이용자 권익 보호를 추진합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 탐색기 -->
+    <section id="duties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">주요 업무</span>
+          <h2>분야별 핵심 업무 안내</h2>
+          <p>카드를 클릭하면 추진 배경과 국민 체감 효과를 자세히 확인할 수 있습니다.</p>
+        </div>
+
+        <!-- 카테고리 필터 -->
+        <div class="filter-tabs" role="tablist" aria-label="업무 분야 필터">
+          <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">전체 보기</button>
+          <button class="tab-btn" data-category="science" role="tab" aria-selected="false">과학기술·R&D</button>
+          <button class="tab-btn" data-category="ai" role="tab" aria-selected="false">AI·디지털</button>
+          <button class="tab-btn" data-category="telecom" role="tab" aria-selected="false">통신·전파·보안</button>
+          <button class="tab-btn" data-category="future" role="tab" aria-selected="false">미래원천·우주</button>
+        </div>
+
+        <div id="dutyGrid" class="duty-grid" aria-live="polite"></div>
+        <p id="emptyState" class="empty-state" hidden>검색 조건에 맞는 업무가 없습니다. 다른 키워드로 검색해 보세요.</p>
+      </div>
+    </section>
+
+    <!-- 국민 체감 서비스 -->
+    <section id="services" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">국민참여·서비스</span>
+          <h2>국민이 바로 이용할 수 있는 주요 서비스</h2>
+          <p>일상생활과 연구·기업 활동에 도움이 되는 대표적인 대국민 창구입니다.</p>
+        </div>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <span class="service-type">디지털 교육</span>
+            <h3>디지털 배움터</h3>
+            <p>키오스크, 모바일 금융, AI 활용법 등 전 국민 대상 맞춤형 디지털 역량 교육을 무료로 제공합니다.</p>
+            <span class="service-target">대상: 전 국민 (고령층·소상공인 등)</span>
+          </div>
+          <div class="service-card">
+            <span class="service-type">통신·요금</span>
+            <h3>통신요금 정보포털 (스마트초이스)</h3>
+            <p>본인의 이용 패턴에 맞는 최적의 요금제를 비교하고 미환급 통신비를 간편하게 조회할 수 있습니다.</p>
+            <span class="service-target">대상: 이동통신 이용자</span>
+          </div>
+          <div class="service-card">
+            <span class="service-type">연구·지원</span>
+            <h3>국가 R&D 사업 통합공고</h3>
+            <p>대학, 연구기관, 기업을 대상으로 하는 정부 연구개발 과제 공고 및 지원 절차를 안내합니다.</p>
+            <span class="service-target">대상: 연구자·스타트업·기업</span>
+          </div>
+          <div class="service-card">
+            <span class="service-type">사이버 안전</span>
+            <h3>사이버 보안·피싱 예방 안내</h3>
+            <p>스미싱·보이스피싱 등 디지털 범죄 예방 수칙과 침해사고 신고·대응 정보를 제공합니다.</p>
+            <span class="service-target">대상: 전 국민·중소기업</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+          <p>과학기술정보통신부 업무와 관련해 국민들께서 자주 문의하시는 내용입니다.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>과학기술정보통신부의 정책 제안이나 민원은 어디서 신청하나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>국민신문고(epeople.go.kr) 또는 과학기술정보통신부 공식 누리집의 국민참여 게시판을 통해 정책 제안, 질의, 민원을 온라인으로 접수하실 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>가계통신비 절감을 위해 어떤 정책들이 시행되고 있나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>중저가 5G 요금제 다양화, 알뜰폰(MVNO) 경쟁력 강화, 단말기 선택권 확대, 취약계층 요금 감면 등 이용자 부담을 낮추기 위한 다양한 정책을 추진하고 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>중소기업이나 스타트업도 AI·디지털 바우처 지원을 받을 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>네, 데이터 바우처, AI 바우처, 클라우드 서비스 보급·확산 사업 등을 통해 중소·벤처기업이 필요한 디지털 솔루션을 도입할 수 있도록 지원하고 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>보이스피싱이나 스미싱 의심 문자를 받았을 때는 어떻게 해야 하나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>출처가 불분명한 URL은 절대 클릭하지 마시고, 한국인터넷진흥원(KISA) 보호나라 또는 국번 없이 118 상담센터를 통해 신고 및 안내를 받으실 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>과학기술정보통신부 주요 업무 안내 포털</strong>
+        <p>세종특별자치시 가름로 194 (어진동) | 대표 안내: 국민콜 110</p>
+      </div>
+      <p class="footer-note">본 포털은 과학기술정보통신부의 주요 업무를 국민에게 알기 쉽게 소개하기 위해 제작된 정보전달 웹 페이지입니다.</p>
+    </div>
+  </footer>
+
+  <!-- 상세 보기 모달 -->
+  <div class="modal-backdrop" id="dutyModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" aria-label="창 닫기">&times;</button>
+      <span class="modal-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-section">
+        <h4>주요 추진 내용</h4>
+        <ul id="modalPoints"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>국민 체감 효과</h4>
+        <p id="modalImpact"></p>
+      </div>
+
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
